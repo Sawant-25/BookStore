@@ -1,0 +1,38 @@
+google fonts
+tailwind
+tailwind components -daisyUI
+react-slick liabrary
+
+for routing library used is - react-router-dom
+
+from public directory we cannot import the files into other components
+
+
+Hooks are functions in React that allow us to manage state, do changes as per the state, and other React features without
+using class components. They provide a way to reuse stateful logic across components
+
+useState()- It is used to manage and update state, while
+
+useEffect()- it is used for handling side effects during component mount, update and unmount.
+
+
+to use npm start command- we need to add start: node index.js in package.json file 
+
+nodemon- to avoid running server everytime when updations performed. By just refreshing the page we can see the 
+updates.
+
+by adding type:module in package.json file we can use import statement to import the packages instead of using
+require statement.
+
+
+To fetch book cards dynamically we store that list.json file in DB, and then fetch all the book cards using
+controller and model and route.
+
+
+To integrate the API in frontend we use axios library
+
+When we use different ports for backend and frontend and try to access backend from frontend then gives CORS error,
+as for security reasons the access for backend using different port for frontend is denied by default.
+
+
+To hide the user credentials to protect them for unauthorized access , we use bcryptjs library
